@@ -10,3 +10,6 @@ Milestones
 * The 'timebase' of the engine is kept in sync by the input midi flow
 
 
+## Playback Engine
+* Implements a callback function that is called by Juce a fixed amount of time per second (depending on the resoltion required)
+* Has a property named bpm (Beats per minute) that determines how fast (or slow) the playback is.
