@@ -13,3 +13,4 @@ Milestones
 ## Playback Engine
 * Implements a callback function that is called by Juce a fixed amount of time per second (depending on the resoltion required)
 * Has a property named bpm (Beats per minute) that determines how fast (or slow) the playback is.
+* The events in a track must be defined in a way that is not bpm dependent.
