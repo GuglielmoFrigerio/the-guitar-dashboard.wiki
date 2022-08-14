@@ -4,5 +4,8 @@ Project Goals
 
 Milestones
 * Record a track
+* Receive a midi note and play a sound
+* An engine that plays a midi track
+* The 'timebase' of the engine is kept in sync by the input midi flow
 
 
