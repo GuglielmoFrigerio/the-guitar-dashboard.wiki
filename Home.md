@@ -14,3 +14,6 @@ Milestones
 * Implements a callback function that is called by Juce a fixed amount of time per second (depending on the resoltion required)
 * Has a property named bpm (Beats per minute) that determines how fast (or slow) the playback is.
 * The events in a track must be defined in a way that is not bpm dependent.
+
+## Resources
+[High Resolution Timers in Juce](https://docs.juce.com/master/classTime.html#af33d7295da41f2d645d8a5e93f1cfe45)
