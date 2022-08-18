@@ -17,3 +17,6 @@ Milestones
 
 ## Resources
 [High Resolution Timers in Juce](https://docs.juce.com/master/classTime.html#af33d7295da41f2d645d8a5e93f1cfe45)
+
+### Midi files exported from Cubase
+Midi files exported from Cubase are type 1, with 480 ticks per quarter-note. 
