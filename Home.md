@@ -1,10 +1,17 @@
-Project Goals
+## Project Goals
 * Automate the pedal swing in the 'Dancing with the moonlit knight' solo at 2:47
 * Automate the background guitar track in 'The Battle of Epping Forest' at 4:12
 * Automate the patch switching while performing a song.
 * Twelve strings guitar emulation
 
-Milestones
+# Use Cases
+## The Battle of Epping Forest
+* A midi track containing a fade out starts playing, triggered by the TriplePlay
+* The track waits 6 measures of 7/4 and then play the fade out which lasts 5 measures of 7/4
+* Just before the end the fifth measure's end it switch to the next patch
+
+
+## Milestones
 * Record a track
 * Receive a midi note and play a sound
 * An engine that plays a midi track
