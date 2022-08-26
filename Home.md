@@ -1,5 +1,6 @@
 Project Goals
 * Automate the pedal swing in the 'Dancing with the moonlit knight' solo at 2:47
+* Automate the background guitar track in 'The Battle of Epping Forest' at 4:12
 * Automate the patch switching while performing a song.
 * Twelve strings guitar emulation
 
