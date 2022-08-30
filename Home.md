@@ -11,6 +11,10 @@
 * The track play the fade out which lasts 4 measures of 7/4
 * Just before the end the fifth measure's end it switch to the next patch
 
+### The additional muted track at 4:16
+* A midi/sample track containing the background mute track starts playing triggered by the TriplePlay.
+* The track contains four 7/4 measures of silence and then contains events needed to play the samples.
+
 
 ## Milestones
 * Record a track
