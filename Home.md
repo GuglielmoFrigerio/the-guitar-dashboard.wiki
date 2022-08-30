@@ -6,8 +6,9 @@
 
 # Use Cases
 ## The Battle of Epping Forest
-* A midi track containing a fade out starts playing, triggered by the TriplePlay
-* The track waits 6 measures of 7/4 and then play the fade out which lasts 5 measures of 7/4
+### The initial guitar fade
+* A midi track containing a fade out starts playing, triggered by the Pedal
+* The track play the fade out which lasts 4 measures of 7/4
 * Just before the end the fifth measure's end it switch to the next patch
 
 
