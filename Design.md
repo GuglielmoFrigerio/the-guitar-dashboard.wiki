@@ -7,3 +7,8 @@
 * When the program loads a song from the xml configuration a Marker is created for every Patch in the song
 * The Patch can have its 'clickPoint' but if not, the program will assign one based on the previous Marker's clickPoint.
 * A song can only have one Marker Track
+
+# Tracks
+* A song contains at least the Marker Track.
+* A song usually contains a Midi Track to control the AxeFx3 device (patch changing, fade in, fade out, ...)
+* A song can contains an audio track with some samples to play when the song is performing. 
