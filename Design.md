@@ -3,6 +3,7 @@
 # Markers 
 * Represent a time point into a song that is represented by the number of clicks from the song's begin.
 * When the user clicks leftmost or rightmost switches on the pedalboard the program jumps from the current position to the next or previous marker.
+* When the next marker of the previous marker switch on the pedalboard is pressed the PlaybackEngine must find the appropriate marker based on the current clickPoint and change the current clickPoint position based on the clickPoint specified by the selected marker.
 * A marker can cause a song to start playing or stop playing.
 * When the program loads a song from the xml configuration a Marker is created for every Patch in the song
 * The Patch can have its 'clickPoint' but if not, the program will assign one based on the previous Marker's clickPoint.
