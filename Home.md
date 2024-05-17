@@ -15,6 +15,8 @@
 * A midi/sample track containing the background mute track starts playing triggered by the TriplePlay.
 * The track contains four 7/4 measures of silence and then contains events needed to play the samples.
 
+class diagram
+https://excalidraw.com/#room=5ab0fcb6ab64c1e598a0,vxeksEGe51i3nOPNwY-Uuw
 
 ## Milestones
 * Record a track
